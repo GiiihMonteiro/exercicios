@@ -1,0 +1,22 @@
+body{
+    text-align: center;
+    background-color: rgb(206, 205, 205);
+}
+section{
+    text-align: left;
+    background-color: white;
+    margin: 30px;
+    padding: 12px;
+    border-radius: 10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+h2{
+    color: brown;
+}
+h1{
+    color: rgb(3, 3, 110);
+}
+small{
+    color: rgb(58, 57, 57);
+    font-family:Arial, Helvetica, sans-serif
+}

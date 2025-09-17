@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
+</head>
+<body>
+    <h1>Formulário Simples</h1>
+    <form action="" method="post"> <!--"post" é para enviar em um negócio externo-->
+        <p><label for="inome">Nome:</label> <!-- etiqueta para "id" do campo selecionado-->
+            <input type="text" name="nome" id="inome"></p> <!--"input" + conjunto de atributos de identificação: tipo, nome, id-->
+        <p><label for="iemail">Email:</label>
+            <input type="email" name="email" id="iemail"></p>
+        <p><label for="isenha">Senha</label>
+        <input type="password" name="senha" id="isenha">
+        </p>
+        <input type="submit" value="Cadastro"> <!--"submit" é o botão para enviar/entrar--> <!--"volue" inserir texto no botão-->
+
+        <hr>
+
+    <h1>Formulário de Cadastro</h1>
+    <!--label é etiqueta, para direcionar para a caixa de texto-->
+        <p><label for="inomecom">Nome Completo:</label>
+            <input type="text" name="nomecom" id="inomecom"></p>
+        <p><label for="inomeusu">Nome de Usuário:</label>
+            <input type="text" name="nomeusu" id="inomeusu"></p>
+        <p><label for="iiemail">Email:</label>
+            <input type="email" name="email" id="iiemail"></p>
+        <p><label for="iisenha">Senha:</label>
+            <input type="password" name="senha" id="iisenha">
+        </p>
+
+
+    <p>Time:<br>
+        <!--"radio" é o tipo de seleção para que apenas um botão por vez seja selecionado dentro de um grupo -->
+        <input type="radio" name="São Paulo" id="são paulo">São Paulo
+        <input type="radio" name="Corinthians" id="corinthians">Corinthians
+        <input type="radio" name="Flamengo" id="flamengo">Flamengo
+        <input type="radio" name="Palmeiras" id="palmeiras">Palmeiras
+        </p>
+
+        <p>Interesses:<br>
+            <!--"checkbox" é a caixinha com os nomes das cidades/estados (depende do que está sendo pedido)-->
+            <input type="checkbox" name="Tecnologia" id="itec"> Tecnologia
+            <input type="checkbox" name="Esportes" id="iespo">Esporte
+            <input type="checkbox" name="Música" id="imusic">Música
+        </p>
+
+        <p><label for="icidade">Cidade:</label>
+            <!--"select" é para adicionar a caixinha de seleção-->
+            <!--"option" são as opções-->
+            <select name="cidade" id="icidade">
+                <option value="selecione">Selecione...</option>
+                <option value="sp">São Paulo</option>
+                <option value="rj">Rio de Janeiro</option>
+                <option value="bh">Belo Horizonte</option>
+            </select>
+
+            <!--"textarea" é para adicionar um campo de texto multilinhas-->
+            <!--"cols" definir largura visivel de um elemeno "textarea"-->
+            <!--"rows" definir altura visivel de um elemento "textarea"-->
+
+        <p><label for="imensagem">Mensagem:</label><br>
+        <textarea name="mensagem" id="imensagem" cols="30" rows="10"></textarea></p>
+
+    <input type="submit" value="Enviar"> <!--tipo "submit" é para selecionar um botão-->
+    <!--"value" adicionar texto o botão-->
+    <input type="reset"> <!--o tipo "reset" é para apagar as informações que foram marcadas no formulário-->
+
+</form>
+</body>
+</html>
